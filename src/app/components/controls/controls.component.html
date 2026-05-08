@@ -1,0 +1,9 @@
+
+<div class="panel-botones">
+  <button 
+    *ngFor="let c of misColores"
+    [style.backgroundColor]="c.valor" 
+    (click)="presionarBoton(c)"
+    class="btn">
+    {{ c.nombre }} </button>
+</div>

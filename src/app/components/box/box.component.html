@@ -1,0 +1,17 @@
+<div class="escenario" [style.backgroundColor]="fondoNegro">
+  
+  <div class="layout">
+    <h2 [style.color]="colorActualCaja">
+      Color seleccionado: {{ nombreActualColor }}
+    </h2>
+
+    <div class="caja-principal"
+      [style.backgroundColor]="colorActualCaja"
+      [style.borderColor]="bordeAmarillo"
+      [style.borderWidth]="'6px'">
+    </div>
+
+    <app-controls (alCambiarColor)="actualizarColor($event)"></app-controls>
+  </div>
+
+</div>
